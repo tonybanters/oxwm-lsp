@@ -1,0 +1,10 @@
+{
+    "name": "oxwm",
+    "words": ["oxwm%.%w+"],
+    "settings": {
+        "Lua.runtime.version": "Lua 5.4",
+        "Lua.diagnostics.globals": [
+            "oxwm"
+        ]
+    }
+}
